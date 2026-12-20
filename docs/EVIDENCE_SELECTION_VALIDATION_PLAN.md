@@ -9,6 +9,8 @@ This is the execution guide for the `VLD-*` tasks in [PLANS.md](../PLANS.md). It
 3. **Make validation availability truthful (`EVI-05`).** Show whether the separately isolated worker is actually available. A queued job is not an executed test. Worker deployment (`EVI-13`) is a later security/cost decision, not a prerequisite to share honest evidence.
 4. **Prove one journey (`VLD-03`).** Use a real search requirement such as “find a PostgreSQL MCP server that cannot write.” Show how the product handles an advertised read-only candidate with an arbitrary-SQL path, and how it distinguishes an auth-gated remote from an unreachable one. Record the deployed commit, timestamps, fixture and production observations, and limitations. Never imply that a successful listing or finite probe proves a write path unreachable.
 
+The [VLD-03 PostgreSQL walkthrough](reports/POSTGRESQL_SELECTION_VLD_03.md) records the production decision and separates live observations from the arbitrary-SQL and remote-state fixtures.
+
 Run `VLD-01` measurement and `VLD-02` developer conversations alongside implementation. Do not wait for a social post to discover whether the selection workflow helps anyone.
 
 ## What to learn
